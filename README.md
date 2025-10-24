@@ -20,11 +20,8 @@ Vue.js 프론트엔드와 Spring Boot 백엔드로 구성되어 있으며, **AI 
 
 ## 📸 프로젝트 구현샷
 
-### 🏠 메인 대시보드 & 📝 퀘스트 관리
-<img width="934" height="585" alt="스크린샷 2025-10-22 오전 3 09 14" src="https://github.com/user-attachments/assets/e4e088d6-b877-4387-a032-e4ecad987821" />
-
-### 📅 캘린더 뷰
-<img width="783" height="780" alt="스크린샷 2025-10-22 오전 3 09 34" src="https://github.com/user-attachments/assets/dd21307d-42db-4044-9228-96a5270f324f" />
+### 📅 캘린더 뷰 & 캘린더 보드
+<img width="1920" height="1080" alt="Spooky" src="https://github.com/user-attachments/assets/d95e1449-e678-40b3-899f-2a34928f427b" />
 
 ### 🤖 AI 퀘스트
 <img width="453" height="810" alt="스크린샷 2025-10-22 오전 3 08 57" src="https://github.com/user-attachments/assets/6267933b-fc13-4898-9e46-db726ba9198c" />
